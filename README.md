@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/krizad-templates](https://github.com/krizad/krizad-templates) (`templates/nextjs`). Please use the new repository for updates and issues.
+
 # Feature-Driven Next.js Boilerplate
 
 A production-ready Next.js boilerplate enforcing a strict Feature-Driven and Clean Architecture. This boilerplate is designed to build scalable, maintainable, and highly decoupled web applications.
